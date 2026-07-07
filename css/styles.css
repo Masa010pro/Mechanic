@@ -1,0 +1,112 @@
+/* Supa Mechanics Uganda — styles */
+:root{
+  --green:#0f7a3a;
+  --green-dark:#0a5828;
+  --yellow:#fcd116;
+  --red:#d21034;
+  --ink:#1a1a1a;
+  --muted:#5b6470;
+  --bg:#f7f6f2;
+  --card:#ffffff;
+  --shadow:0 6px 20px rgba(0,0,0,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{background:#fff;border-bottom:3px solid var(--yellow);position:sticky;top:0;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{font-weight:800;font-size:1.4rem;color:var(--green-dark);letter-spacing:.5px}
+.logo span{color:var(--red)}
+.nav ul{list-style:none;display:flex;gap:22px}
+.nav a{color:var(--ink);font-weight:500}
+.nav a.active,.nav a:hover{color:var(--green);text-decoration:none}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:11px 22px;border-radius:8px;font-weight:600;border:none;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--green-dark);text-decoration:none;color:#fff}
+.btn-yellow{background:var(--yellow);color:var(--ink)}
+.btn-yellow:hover{background:#e6bd0d;color:var(--ink)}
+.btn-red{background:var(--red)}
+.btn-red:hover{background:#a80c28}
+
+/* Hero */
+.hero{position:relative;min-height:520px;display:flex;align-items:center;color:#fff;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('../images/hero.jpg') center/cover no-repeat}
+.hero-content{padding:80px 0;max-width:720px}
+.hero h1{font-size:3rem;line-height:1.1;margin-bottom:18px}
+.hero h1 em{color:var(--yellow);font-style:normal}
+.hero p{font-size:1.15rem;margin-bottom:28px;opacity:.95}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+
+/* Sections */
+section{padding:70px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{font-size:2.2rem;color:var(--green-dark);margin-bottom:10px}
+.section-title p{color:var(--muted);max-width:600px;margin:0 auto}
+
+/* Service cards */
+.grid{display:grid;gap:24px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 12px 28px rgba(0,0,0,.12)}
+.card img{height:200px;width:100%;object-fit:cover}
+.card-body{padding:22px}
+.card-body h3{color:var(--green-dark);margin-bottom:10px;font-size:1.25rem}
+.card-body p{color:var(--muted);margin-bottom:14px}
+.tag{display:inline-block;background:var(--yellow);color:var(--ink);padding:4px 12px;border-radius:20px;font-size:.8rem;font-weight:600;margin-bottom:10px}
+
+/* For Who section */
+.for-who{background:#fff}
+.who-card{padding:30px;border-left:4px solid var(--green);background:var(--bg);border-radius:8px}
+.who-card h3{color:var(--red);margin-bottom:12px}
+
+/* CTA strip */
+.cta-strip{background:var(--green-dark);color:#fff;text-align:center;padding:50px 20px}
+.cta-strip h2{margin-bottom:14px;font-size:1.8rem}
+.cta-strip p{margin-bottom:22px;opacity:.9}
+
+/* Forms */
+.form{background:#fff;padding:32px;border-radius:var(--radius);box-shadow:var(--shadow);max-width:620px;margin:0 auto}
+.form label{display:block;margin-bottom:6px;font-weight:600;color:var(--ink)}
+.form input,.form select,.form textarea{width:100%;padding:11px 14px;border:1px solid #d6d8dc;border-radius:8px;font-size:1rem;font-family:inherit;margin-bottom:16px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--green)}
+.form textarea{min-height:120px;resize:vertical}
+
+/* Parts list */
+.parts-table{width:100%;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border-collapse:collapse}
+.parts-table th{background:var(--green);color:#fff;text-align:left;padding:14px 18px}
+.parts-table td{padding:14px 18px;border-top:1px solid #eee}
+.parts-table tr:hover{background:#fafafa}
+.price{color:var(--red);font-weight:700}
+
+/* Contact info */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+.info-list{list-style:none}
+.info-list li{padding:12px 0;border-bottom:1px solid #e5e7ea}
+.info-list strong{color:var(--green-dark);display:block}
+
+/* Footer */
+.site-footer{background:#1a1a1a;color:#cfd2d6;padding:50px 0 20px;margin-top:40px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:30px}
+.site-footer h4{color:var(--yellow);margin-bottom:14px}
+.site-footer ul{list-style:none}
+.site-footer ul li{padding:5px 0}
+.site-footer a{color:#cfd2d6}
+.copyright{text-align:center;padding-top:20px;border-top:1px solid #333;font-size:.9rem;color:#888}
+
+/* Page header (non-home) */
+.page-head{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:60px 0;text-align:center}
+.page-head h1{font-size:2.4rem;margin-bottom:8px}
+.page-head p{opacity:.9}
+
+/* Responsive */
+@media (max-width:860px){
+  .nav ul{display:none}
+  .hero h1{font-size:2.2rem}
+  .grid-3,.grid-2,.contact-grid,.footer-grid{grid-template-columns:1fr}
+}
